@@ -21,7 +21,6 @@ import com.mojang.serialization.Codec;
 import mod.gottsch.forge.mageflame.core.MageFlame;
 import net.minecraftforge.common.loot.IGlobalLootModifier;
 import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -38,8 +37,7 @@ public class MageFlameLootModifiers {
 	public static final RegistryObject<Codec<? extends IGlobalLootModifier>> MAGIC_TREASUREs_LOOT_MODIFIER =
 			LOOT_MODIFIER_SERIALIZERS.register("default", AddScrolls.CODEC);
 
-	public static void register() {
-		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+	public static void register(IEventBus bus) {
 		LOOT_MODIFIER_SERIALIZERS.register(bus);
 	}
 }
