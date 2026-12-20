@@ -18,7 +18,6 @@
 package mod.gottsch.forge.mageflame.core.setup;
 
 import com.google.common.eventbus.Subscribe;
-import dev.lambdaurora.lambdynlights.api.DynamicLightHandler;
 import mod.gottsch.forge.mageflame.core.MageFlame;
 import mod.gottsch.forge.mageflame.core.client.model.entity.*;
 import mod.gottsch.forge.mageflame.core.client.renderer.entity.*;
@@ -32,7 +31,6 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 
-import static dev.lambdaurora.lambdynlights.api.DynamicLightHandlers.registerDynamicLightHandler;
 
 /**
  * Client only event bus subscriber.
