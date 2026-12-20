@@ -29,10 +29,6 @@
         },
         {
           "condition": "forge:loot_table_id",
-          "loot_table_id": "minecraft:chests/abandoned_mineshaft"
-        },
-        {
-          "condition": "forge:loot_table_id",
           "loot_table_id": "minecraft:chests/simple_dungeon"
         },
         {
@@ -41,27 +37,11 @@
         },
         {
           "condition": "forge:loot_table_id",
-          "loot_table_id": "minecraft:chests/under_water_ruin_big"
+          "loot_table_id": "minecraft:chests/underwater_ruin_big"
         },
         {
           "condition": "forge:loot_table_id",
           "loot_table_id": "minecraft:chests/ruined_portal"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "minecraft:gameplay/fishing/junk"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "minecraft:gameplay/fishing/treasure"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "minecraft:entities/blaze"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "minecraft:entities/witch"
         }
       ]
     }

@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.1] - 2026-12-20
+
+### Fixed
+
+- Scrolls and Glowglob Balls now turn up in vanilla loot: dungeon, mineshaft, temple and other chests, and more rarely from fishing (junk and treasure catches), blazes and witches. The loot modifier was never registered, so it was skipped with a "Could not decode GlobalLootModifier" error.
+- Winged Torch, Ember Hound and Bubble Flame scrolls are added one at a time instead of in a random-sized stack.
+- Loot is now added to large underwater ruin chests (the loot table name was misspelled).
+- Fishing only adds loot to junk and treasure catches, not to fish.
+
+## [3.0.0] - 2025-10-07
+
+### Changed
+
+- Updated to be compatible with Treasure2 v4.0.0+
+- 
 ## [2.1.0] - 2025-02-25
 
 ### Changed

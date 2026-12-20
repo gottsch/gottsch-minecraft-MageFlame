@@ -21,6 +21,7 @@ import mod.gottsch.forge.mageflame.core.MageFlame;
 import mod.gottsch.forge.mageflame.core.entity.creature.*;
 import mod.gottsch.forge.mageflame.core.entity.projectile.thrown.GlowglobBallEntity;
 import mod.gottsch.forge.mageflame.core.item.ModItems;
+import mod.gottsch.forge.mageflame.core.loot.modifier.MageFlameLootModifiers;
 import mod.gottsch.forge.mageflame.core.network.ModNetwork;
 import net.minecraft.core.particles.ParticleType;
 import net.minecraft.core.particles.SimpleParticleType;
@@ -134,5 +135,6 @@ public class Registration {
 		ModItems.register(eventBus);
 		ENTITIES.register(eventBus);
 		PARTICLES.register(eventBus);
+		MageFlameLootModifiers.register(eventBus);
 	}
 }
